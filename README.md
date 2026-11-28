@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="180" alt="Omnex logo" src="https://github.com/user-attachments/assets/7d36383c-dd9c-4104-b952-45ba14dad95f" />
+<img width="360" alt="Omnex logo" src="https://github.com/user-attachments/assets/7d36383c-dd9c-4104-b952-45ba14dad95f" />
 
 # Omnex
 
