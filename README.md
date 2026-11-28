@@ -200,6 +200,5 @@ Omnex checks GitHub Releases and installs signed updates from inside the app on 
 
 <div align="center">
 
-Made with 💜 by **Aiden Stickel** · Built with Tauri, React and Rust
 
 </div>
