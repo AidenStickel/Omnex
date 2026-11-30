@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="360" alt="Omnex logo" src="https://github.com/user-attachments/assets/7d36383c-dd9c-4104-b952-45ba14dad95f" />
+<img src="media/omnex-intro.gif" width="760" alt="Omnex: the glass ring logo rises out of an aurora and OMNEX appears beside it." />
 
 # Omnex
 
@@ -18,6 +18,10 @@ Your all-in-one AI command center for **Windows** and **macOS**. Chat with Claud
 ### 🎉 Omnex is **free**: no price, no subscription, no ads.
 
 **[⬇ Download Omnex for free](https://github.com/AidenStickel/Omnex/releases/latest)**
+
+<a href="https://paypal.me/AidenStickel935"><img src="media/support-paypal.png" width="420" alt="☕ Support Omnex on PayPal" /></a>
+
+<sub>Omnex is free forever. A tip helps keep it going, and every feature stays free either way. 💜</sub>
 
 <a href="https://cdn.jsdelivr.net/gh/AidenStickel/Omnex@main/media/omnex-launch.mp4"><img src="media/omnex-preview.gif" width="800" alt="Omnex in 22 seconds: every AI in one app. When one runs out of usage it waits for the reset or switches to your other account." /></a>
 
@@ -46,7 +50,7 @@ Your all-in-one AI command center for **Windows** and **macOS**. Chat with Claud
 
 Omnex will always be free. If it saves you time or money and you'd like to help keep it going, you can chip in any amount on **[PayPal](https://paypal.me/AidenStickel935)**. It's completely optional, and every feature stays free either way. Thank you! 💜
 
-<a href="https://paypal.me/AidenStickel935"><img src="https://img.shields.io/badge/Support%20Omnex-PayPal-0070ba?style=for-the-badge&logo=paypal&logoColor=white" alt="Support Omnex on PayPal" /></a>
+<p align="center"><a href="https://paypal.me/AidenStickel935"><img src="media/support-paypal.png" width="520" alt="☕ Support Omnex on PayPal" /></a></p>
 
 ---
 
@@ -84,8 +88,11 @@ Juggling five AI tabs, three subscriptions and a folder of half-finished prompts
 | ⏳ **Usage alerts** | Omnex pops up when an AI runs out of usage, shows a live countdown to the reset, and notifies you when it's back. |
 | 💸 **Know what everything costs** | Spend by model, project and conversation, a month-end forecast, a subscription tracker and a price comparison. |
 | 🔄 **Your data, synced, on your terms** | Sign in and sync instantly between computers through **your own self-hosted server**. API keys are end-to-end encrypted. |
-| 🖥️ **Local AI center** | Download, load, benchmark and tune local models, with RAM and GPU readouts. |
-| 🎨 **Make it yours** | Eight themes with completely different layouts, from a classic sidebar to a radial space menu and an IDE-style workbench. |
+| ↺ **Continue where you left off** | Pick up a chat from **Claude Code, Codex, Claude or ChatGPT** inside Omnex with its context carried over. |
+| 🤗 **AI models store** | Browse **Hugging Face** live and the popular Ollama models, see which sizes fit your PC, and download in one click. |
+| ✦ **AI skills store** | Over a million skills for **Claude Code and Codex**: browse by category, read every file, install in one click. |
+| 🖥️ **Local AI center** | Load, benchmark and tune local models, with RAM and GPU readouts. |
+| ✨ **A new look** | **Aurora Glass**: frosted glass over a soft aurora (three background strengths), a command-center Overview, an AI Chat that feels like the Claude and ChatGPT apps, and a menu that folds away. Plus nine more themes. |
 
 
 ### ▶ See every feature in action
@@ -132,6 +139,25 @@ Go to **[Releases → Latest](https://github.com/AidenStickel/Omnex/releases/lat
 - **Prompt templates** with fill-in blanks, **personas** (reviewer, tutor, editor, or your own), and a **local prompt improver**.
 - **Projects and memory:** per-project instructions, approved memories and a searchable knowledge base (keyword + local embeddings).
 - Full-text search across every conversation; import from ChatGPT and Claude exports.
+
+</details>
+
+<details>
+<summary><b>↺ Continue where you left off</b></summary>
+
+- Your recent **Claude Code** and **Codex** sessions on this computer show up automatically.
+- Bring over your **Claude** and **ChatGPT** chats with their official data export (the .zip from Settings → Export data). A copy stays on your computer only, and you can remove it anytime.
+- **Continue here** starts a new chat with a summary of where you were (title, project folder, earlier messages and the latest ones in full), ready to send to any AI.
+- The AI Chat start screen shows a **Pick up where you left off** row, so your last sessions are one click away.
+
+</details>
+
+<details>
+<summary><b>⤓ Installs: apps, AI models and AI skills</b></summary>
+
+- **Apps:** everything Omnex works with (Ollama, LM Studio, Docker, Tailscale, Git, Claude Code, Codex and more), what each unlocks and how to install it.
+- **AI models:** the live **Hugging Face** catalog (trending, coding, vision, embeddings) and the popular Ollama models, with exact sizes, a *Fits your PC* badge and one-click downloads to Ollama or LM Studio.
+- **AI skills:** browse **1,000,000+ skills** for Claude Code and Codex from skillsmp.com by category, read the SKILL.md and every file, and install to either coding AI. Omnex copies the files and never runs them.
 
 </details>
 
@@ -215,8 +241,11 @@ Go to **[Releases → Latest](https://github.com/AidenStickel/Omnex/releases/lat
 <details>
 <summary><b>🎨 Look and feel</b></summary>
 
-- Themes with their own layouts: **Omnex Dark**, **Light**, **OLED**, **Aurora Glass** (icon rail), **Bento Board** (top bar), **Synthwave Command** (command panel), **Orbit** (radial menu) and **Workbench** (IDE style).
-- An animated logo intro, full screen by default (F11 to toggle), a system tray, global shortcuts and an in-app **Roadmap** page.
+- **Aurora Glass** (the new default): frosted glass panels over a soft aurora, with three background strengths (Frosted fog, Vignette, Muted mesh) and a **Reduce transparency** option.
+- A new **glass ring** logo and intro: stars connect into the ring, OMNEX appears beside it, and Omnex greets you by name.
+- **Command center** Overview, a **greeting for the time of day** ("Good evening, Sam"), store-style pages everywhere, and a main menu that collapses to icons (`Ctrl` + `B`).
+- More themes with their own layouts: **Mica Violet**, **Graphite**, **Sand & Ink**, **Omnex Dark**, **Light**, **OLED**, **Bento Board**, **Synthwave Command**, **Orbit** and **Workbench**.
+- Full screen by default (F11 to toggle), a system tray, global shortcuts and an in-app **Roadmap** page.
 
 </details>
 
@@ -264,6 +293,8 @@ Your AI computer in your pocket: see everything your PC is doing, chat with any 
 | Keys | Action |
 |---|---|
 | `Ctrl` + `1`…`9` | Jump between pages |
+| `Ctrl` + `N` / `Ctrl` + `K` | New chat / search chats (in AI Chat) |
+| `Ctrl` + `B` | Collapse or expand the menu |
 | `Enter` / `Shift` + `Enter` | Send / new line |
 | `F11` | Toggle full screen |
 | `Esc` | Close menus and popups |
@@ -282,11 +313,12 @@ Your AI computer in your pocket: see everything your PC is doing, chat with any 
 
 ## 🗺️ What's next
 
+- 💬 **The best of Claude and ChatGPT, in Omnex:** memory, Artifacts and Canvas, a thinking control, editing with versions, temporary chats, deep research, data analysis, voice mode and more
+- 📊 **Live usage from your Claude and ChatGPT plans**, shown just like the real apps
+- 📱 **Update your other computers from your phone**, and select and delete many chats at once
 - 🧠 **Orchestration, round two:** more power for AI teams and visual workflows
-- 🪟 **Desktop assistant:** Omnex everywhere in Windows, with a command palette, a floating window and screen and clipboard helpers
-- 🧩 **Extensions and MCP:** third-party extensions, MCP servers and a workflow marketplace
 
-**Recently shipped:** 📱 **Omnex Mobile** for Android (chat, stats, tasks, PC control, notifications and a home-screen widget), 🧑‍💻 **Developer Studio**, and 🤝 **AI team workflows, documents, web research, images and push-to-talk** (5.6).
+**Recently shipped:** ✨ **the new look** (Aurora Glass, glass ring logo and intro, command center, Claude-style AI Chat), ↺ **Continue where you left off**, ⤓ **AI models and AI skills stores**, 📱 **Omnex Mobile** for Android, 🧑‍💻 **Developer Studio**, and 🤝 **AI team workflows, documents, web research, images and push-to-talk**.
 
 The full plan is in the app under **Roadmap**.
 
@@ -333,7 +365,7 @@ Yes. Use local models (Ollama / LM Studio) and flip the **offline switch** to bl
 <details>
 <summary><b>Found a bug or have an idea?</b></summary>
 
-Open an [issue](https://github.com/AidenStickel/Omnex/issues). Feedback is welcome!
+Use **✉ Feedback** at the bottom of the menu in Omnex (or Settings → About): write your first name, email and message, and it goes straight to me. You can also open an [issue](https://github.com/AidenStickel/Omnex/issues). Feedback is welcome!
 </details>
 
 ---
@@ -344,6 +376,8 @@ Open an [issue](https://github.com/AidenStickel/Omnex/issues). Feedback is welco
 
 Made with 💜 by **Aiden Stickel** · Built with Tauri, React and Rust
 
-**[⬇ Get Omnex free](https://github.com/AidenStickel/Omnex/releases/latest)** · **[☕ Support on PayPal](https://paypal.me/AidenStickel935)**
+**[⬇ Get Omnex free](https://github.com/AidenStickel/Omnex/releases/latest)**
+
+<a href="https://paypal.me/AidenStickel935"><img src="media/support-paypal.png" width="420" alt="☕ Support Omnex on PayPal" /></a>
 
 </div>
