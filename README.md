@@ -33,18 +33,20 @@ Chat with Claude, ChatGPT, Gemini and local models side by side, steer your codi
 
 <a name="whats-new"></a>
 <details>
-<summary><h2>🆕 What's new in 5.8.5</h2></summary>
+<summary><h2>🆕 What's new in 5.9</h2></summary>
 
 | | |
 |---|---|
+| 🌐 **Every AI in one place** | Groq, Grok, llama.cpp, Jan, GPT4All and any OpenAI-compatible server join Claude, ChatGPT, Gemini, OpenRouter, Ollama and LM Studio, with live AI status and a ★ Smart pick. *(5.9)* |
+| 🔁 **Accounts that look after themselves** | When an account runs low, Omnex offers the next one, with budgets per account and project, and one history of every chat from every AI. *(5.9)* |
+| 📄 **Office files, code and the browser** | The AI makes Word, Excel, PowerPoint and PDF files, runs code with charts in a sealed sandbox, reads PDFs and Office files, and can drive Omnex's built-in browser. *(5.9)* |
+| 🔗 **Share and publish** | Share a chat or publish an artifact as a link. The content travels in the link, so nothing is uploaded or stored. *(5.9)* |
+| 🖼 **Pictures in any chat** | Ask for a picture in any chat: Stable Diffusion on your PC, your OpenAI key, a free online engine, or ChatGPT inside Omnex on your own plan. *(5.9)* |
+| ⌨ **Omnex over any app** | Ctrl+Alt+Space opens a small ask box anywhere. Slack, Google Drive and Word, Excel and PowerPoint connect to Omnex. *(5.9)* |
+| 📱 **An AI on your phone** | A small AI that runs on the phone itself with no PC or internet, chats handed between PC and phone, and files sent to your phone. *(5.9)* |
 | 💜 **Pay what you want** | Omnex stays free for everyone. Support it with any amount from Settings → About, the installer's welcome page or the [download page](https://aidenstickel.github.io/Omnex/), $0 included. *(5.8.5)* |
 | 🗒 **Notes on every device** | A Notes page on Windows, Mac and your phone. Notes, checklists, pins and files sync live through your own server, and **Chat about this note** opens it in a chat. *(5.8.4)* |
-| 📱 **A more capable phone app** | Allow or Deny Claude Code from the app or right from the notification, see your agents and plan meters, share to Omnex from any app, send voice messages and add the new usage widget. *(5.8.4)* |
-| 🧠 **See the AI think** | The AI's reasoning shows folded above its answer. Type your next message while it's still answering, and drop whole folders into a chat. *(5.8.4)* |
-| 🩺 **Account health and a sync watchdog** | Sign-in state and key age for every account, a reset countdown in the tray, a warning when usage climbs fast, and one-click repair when your sync server drops. *(5.8.4)* |
 | ✦ **Claude and ChatGPT inside Omnex** | Artifacts and Canvas, memory, a thinking control, earlier answers kept as versions, temporary chats and deep research, on the plans you already have. *(5.8)* |
-| 🛰 **Agents you can steer** | Every Claude Code and Codex session appears live, with approvals, resume on the right account and a replay of what happened. *(5.8)* |
-| ◼ **Carbon Pro** | The new default look: flat, quiet charcoal with one violet accent and line icons. *(5.7.1)* |
 
 <sub>Every release is listed in the app under **What's New** and on the [Releases](https://github.com/AidenStickel/Omnex/releases) page.</sub>
 
