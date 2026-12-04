@@ -16,9 +16,12 @@ Chat with Claude, ChatGPT, Gemini and local models side by side, pick up any cha
 [![Latest release](https://img.shields.io/github/v/release/AidenStickel/Omnex?label=latest&color=8b3df0)](https://github.com/AidenStickel/Omnex/releases/latest)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Android-1f1b31)](https://github.com/AidenStickel/Omnex/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/AidenStickel/Omnex/total?color=b384f8)](https://github.com/AidenStickel/Omnex/releases)
+[![Pay what you want on Ko-fi](https://img.shields.io/badge/pay%20what%20you%20want-Ko--fi-8b5cf6?logo=kofi&logoColor=white)](https://ko-fi.com/omnex)
 [![Support on PayPal](https://img.shields.io/badge/support-PayPal-0070ba?logo=paypal&logoColor=white)](https://paypal.me/AidenStickel935)
 
-## **[⬇ Download Omnex for free](https://github.com/AidenStickel/Omnex/releases/latest)**
+## **[⬇ Download Omnex for free](https://aidenstickel.github.io/Omnex/)**
+
+<sub>Free for everyone · pay what you want, $0 included</sub>
 
 <a href="https://cdn.jsdelivr.net/gh/AidenStickel/Omnex@main/media/omnex-launch-567.mp4"><img src="media/omnex-launch-preview.webp" width="820" alt="Omnex in 32 seconds: Claude, ChatGPT and local models in one app. The command center, AI Chat, Continue where you left off, the AI models and skills stores and the Omnex Companion App, ending on the glass ring logo." /></a>
 
@@ -95,11 +98,11 @@ Chat with Claude, ChatGPT, Gemini and local models side by side, pick up any cha
 <details>
 <summary><b>☕ Support the project</b></summary>
 
-Omnex will always be free. If it saves you time or money and you'd like to help keep it going, you can chip in any amount on **[PayPal](https://paypal.me/AidenStickel935)**. It's completely optional, and every feature stays free either way. Thank you! 💜
+Omnex will always be free. If it saves you time or money and you'd like to help keep it going, pay what you want on **[Ko-fi](https://ko-fi.com/omnex)** (once or monthly) or **[PayPal](https://paypal.me/AidenStickel935)**. It's completely optional, and every feature stays free either way. Thank you! 💜
 
 </details>
 
-<p align="center"><a href="https://paypal.me/AidenStickel935"><img src="media/support-paypal.png" width="460" alt="☕ Support Omnex on PayPal" /></a></p>
+<p align="center"><a href="https://aidenstickel.github.io/Omnex/"><img src="media/support-p6.png" width="640" alt="What you get: everything, free. What it costs: whatever you want, from $0. Pay and download, or download free." /></a></p>
 
 ---
 
@@ -117,7 +120,7 @@ Juggling five AI tabs, three subscriptions and a folder of half-finished prompts
 
 ## 🚀 Quick start (3 minutes)
 
-1. **[Download](https://github.com/AidenStickel/Omnex/releases/latest)** the installer for your computer and open it.
+1. **[Download](https://aidenstickel.github.io/Omnex/)** the installer for your computer and open it (pay what you want, $0 is fine).
 2. Open **Connections** and pick how you want to talk to AI:
    - **Free and private:** install [Ollama](https://ollama.com) or [LM Studio](https://lmstudio.ai) (or get them from **Installs**). Omnex finds them automatically.
    - **Use a plan you already have:** click **Sign in** on *Claude (your subscription)* or *ChatGPT (your subscription)*.
@@ -305,7 +308,7 @@ Your AI computer in your pocket: see everything your PC is doing, chat with any 
 
 ## ⬇ Download
 
-Go to **[Releases → Latest](https://github.com/AidenStickel/Omnex/releases/latest)** and pick the file for your device:
+Go to the **[Omnex download page](https://aidenstickel.github.io/Omnex/)**: it picks the right file for your device, and you choose what to pay ($0 is fine). Prefer the raw files? They're all on **[Releases → Latest](https://github.com/AidenStickel/Omnex/releases/latest)**:
 
 | Your device | File to download |
 |---|---|
@@ -440,9 +443,9 @@ Use **✉ Feedback** at the bottom of the menu in Omnex (or Settings → About):
 
 **Free to download. Free to use. Free to update.**
 
-**[⬇ Get Omnex free](https://github.com/AidenStickel/Omnex/releases/latest)**
+**[⬇ Get Omnex free](https://aidenstickel.github.io/Omnex/)**
 
-<a href="https://paypal.me/AidenStickel935"><img src="media/support-paypal.png" width="420" alt="☕ Support Omnex on PayPal" /></a>
+**[☕ Pay what you want on Ko-fi](https://ko-fi.com/omnex)** · **[PayPal](https://paypal.me/AidenStickel935)**
 
 Made with 💜 by **Aiden Stickel** · Built with Tauri, React, Rust and Flutter
 

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download Omnex</title>
+<meta name="description" content="Omnex: every AI in one place. Free for Windows, macOS and Android. Pay what you want.">
+<meta property="og:title" content="Download Omnex">
+<meta property="og:description" content="Every AI. One destination. Free for everyone, pay what you want.">
+<meta property="og:image" content="https://aidenstickel.github.io/Omnex/logo.png">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111;--panel:#181818;--line:#2a2a2a;--text:#ededed;--muted:#9a9a9a;--accent:#8b5cf6;--soft:#b49cfb;--ok:#a3c9a8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif;line-height:1.5;min-height:100vh}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;align-items:center;gap:12px}
+header img{width:40px;height:40px;border-radius:9px}
+header b{letter-spacing:.22em}
+header .gh{margin-left:auto;border:1px solid var(--line);border-radius:6px;padding:7px 12px;text-decoration:none;font-size:14px}
+h1{font-size:clamp(32px,6vw,52px);letter-spacing:-.02em;line-height:1.1;margin:56px 0 12px}
+.lead{color:var(--muted);font-size:17px;max-width:640px}
+.chip{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line);border-radius:6px;padding:4px 10px;font-size:13px;color:#cfcfcf;margin-top:18px}
+.platforms{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:34px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px}
+.card b{display:block}.card .muted{color:var(--muted);font-size:13px;margin:2px 0 14px}
+.card.mine{border-color:var(--soft);box-shadow:inset 0 0 0 1px var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid #333;background:#1c1c1c;color:var(--text);border-radius:6px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
+.btn:hover{border-color:#444}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.full{width:100%}
+.note{color:var(--muted);font-size:13px;margin-top:18px}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:46px}
+.feats div{border-top:1px solid var(--line);padding-top:12px;color:#cfcfcf;font-size:14px}
+.feats b{display:block;color:var(--text)}
+footer{margin-top:50px;color:var(--muted);font-size:13px;display:flex;gap:14px;flex-wrap:wrap}
+/* P6 popup */
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;place-items:center;padding:16px;z-index:10}
+.overlay.open{display:grid}
+.modal{background:var(--panel);border:1px solid var(--line);border-radius:10px;width:min(820px,100%);display:grid;grid-template-columns:1fr 1fr;position:relative;box-shadow:0 30px 80px rgba(0,0,0,.6);max-height:calc(100vh - 32px);overflow:auto}
+.modal .x{position:absolute;right:12px;top:10px;background:none;border:0;color:var(--muted);font-size:20px;cursor:pointer}
+.col{padding:28px}.col+.col{border-left:1px solid var(--line)}
+.k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);font-weight:600}
+.col h2{font-size:21px;margin:8px 0 10px}
+.list{display:flex;flex-direction:column;gap:9px;color:#cfcfcf;font-size:14px}
+.list span::before{content:"✓";color:var(--ok);margin-right:8px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;padding:2px;margin-bottom:12px}
+.seg button{background:none;border:0;color:var(--muted);padding:5px 12px;border-radius:4px;font:inherit;font-size:13px;cursor:pointer}
+.seg button.on{background:#2a2a2a;color:#fff}
+.amts{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.amt{min-width:58px;padding:9px 10px;border:1px solid #333;border-radius:6px;background:#151515;color:var(--text);font:inherit;font-weight:700;cursor:pointer}
+.amt.on{border-color:var(--soft);box-shadow:inset 0 0 0 1px var(--soft)}
+.other{display:inline-flex;align-items:center;border:1px solid #333;border-radius:6px;background:#151515;padding:0 8px;color:var(--muted)}
+.other input{width:60px;background:none;border:0;color:var(--text);font:inherit;font-weight:700;padding:9px 4px;outline:none}
+.or{text-align:center;color:var(--muted);font-size:13px;margin-top:10px}
+.or button{background:none;border:0;color:var(--text);text-decoration:underline;font:inherit;cursor:pointer}
+.alt{display:flex;gap:12px;justify-content:center;margin-top:10px;font-size:13px;color:var(--muted)}
+.safe{color:var(--muted);font-size:12px;margin-top:12px}
+@media (max-width:720px){.modal{grid-template-columns:1fr}.col+.col{border-left:0;border-top:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="logo.png" alt=""><b>OMNEX</b><a class="gh" href="https://github.com/AidenStickel/Omnex">GitHub</a></header>
+  <h1 id="title">Get Omnex</h1>
+  <p class="lead">Every AI in one place: Claude, ChatGPT, Gemini and local models side by side, live usage meters, agents and automation, and notes that sync to every device.</p>
+  <div class="chip">✦ Free for everyone · no paid tiers · pay what you want</div>
+  <div class="platforms" id="platforms"></div>
+  <p class="note">Want every file (portable Windows app, server kit, signatures)? See <a href="https://github.com/AidenStickel/Omnex/releases/latest">all downloads on GitHub</a>.</p>
+  <div class="feats">
+    <div><b>Every AI, side by side</b>Claude and ChatGPT on the subscriptions you already have, API keys and free local models.</div>
+    <div><b>Know your limits</b>Live usage meters, reset countdowns and a warning when you're burning through a plan.</div>
+    <div><b>Agents you can steer</b>See Claude Code and Codex working, approve their actions, even from your phone.</div>
+    <div><b>On every device</b>Windows, Mac and Android, synced through your own private server.</div>
+  </div>
+  <footer><span>Omnex is free and open about how it works. Payment is optional and handled by Ko-fi or PayPal; Omnex never sees card details.</span></footer>
+</div>
+
+<div class="overlay" id="p6" role="dialog" aria-modal="true" aria-labelledby="p6title">
+  <div class="modal">
+    <button class="x" id="close" aria-label="Close">×</button>
+    <div class="col">
+      <div class="k">What you get</div>
+      <h2 id="p6title">Everything. Free.</h2>
+      <div class="list">
+        <span>Every AI in one place: Claude, ChatGPT, local models</span>
+        <span>Live usage meters and reset times</span>
+        <span>Agents, approvals and automation</span>
+        <span>Notes and chats on every device</span>
+      </div>
+      <p class="safe">Windows, Mac and Android · no account needed to start</p>
+    </div>
+    <div class="col">
+      <div class="k">What it costs</div>
+      <h2>Whatever you want</h2>
+      <div class="seg" role="radiogroup" aria-label="How often"><button class="on" data-m="0">One time</button><button data-m="1">Monthly</button></div>
+      <div class="amts" id="amts">
+        <button class="amt" data-a="0">$0</button><button class="amt" data-a="3">$3</button><button class="amt on" data-a="5">$5</button><button class="amt" data-a="10">$10</button>
+        <label class="other">$<input id="other" inputmode="numeric" placeholder="Other" aria-label="Other amount"></label>
+      </div>
+      <button class="btn primary full" id="pay">Pay $5 and download</button>
+      <div class="or">or <button id="free">download free</button></div>
+      <div class="alt"><a href="https://paypal.me/AidenStickel935" target="_blank" rel="noopener" id="paypal">Pay with PayPal instead</a></div>
+      <p class="safe" id="safe">Ko-fi opens in a new tab and your download starts here. Omnex never sees your card.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+// Download links come from the latest GitHub release, so this page never needs updating per version.
+const REPO = "AidenStickel/Omnex";
+const KOFI = "https://ko-fi.com/omnex";
+const PAYPAL = "https://paypal.me/AidenStickel935";
+const PLATFORMS = [
+  { id: "win", name: "Windows 10/11", sub: "64-bit installer", match: /_x64-setup\.exe$/ },
+  { id: "mac-arm", name: "Mac (Apple Silicon)", sub: "M1 and newer", match: /aarch64_macos-apple-silicon\.dmg$/ },
+  { id: "mac-intel", name: "Mac (Intel)", sub: "older Macs", match: /x64_macos-intel\.dmg$/ },
+  { id: "android", name: "Android", sub: "Companion app (APK)", match: /^Omnex-Mobile\.apk$/ },
+];
+const fallback = `https://github.com/${REPO}/releases/latest`;
+const urls = {};
+let pending = null, amount = 5, monthly = false;
+
+function guess() {
+  const ua = navigator.userAgent;
+  if (/Android/i.test(ua)) return "android";
+  if (/Mac/i.test(ua)) return "mac-arm";
+  if (/Windows/i.test(ua)) return "win";
+  return "win";
+}
+function render(version) {
+  const mine = guess();
+  if (version) document.getElementById("title").textContent = `Get Omnex ${version}`;
+  document.getElementById("platforms").innerHTML = PLATFORMS.map((p) =>
+    `<div class="card ${p.id === mine ? "mine" : ""}"><b>${p.name}</b><div class="muted">${p.sub}</div><button class="btn ${p.id === mine ? "primary" : ""} full" data-p="${p.id}">Download</button></div>`).join("");
+  document.querySelectorAll("[data-p]").forEach((b) => b.addEventListener("click", () => openP6(b.dataset.p)));
+}
+async function load() {
+  render();
+  try {
+    const r = await fetch(`https://api.github.com/repos/${REPO}/releases/latest`);
+    const rel = await r.json();
+    for (const p of PLATFORMS) {
+      const a = (rel.assets || []).find((x) => p.match.test(x.name));
+      if (a) urls[p.id] = a.browser_download_url;
+    }
+    render((rel.tag_name || "").replace(/^v/, ""));
+  } catch { /* offline or rate-limited: buttons fall back to the releases page */ }
+}
+function openP6(id) { pending = id; document.getElementById("p6").classList.add("open"); update(); }
+function closeP6() { document.getElementById("p6").classList.remove("open"); }
+function startDownload() { const u = urls[pending] || fallback; closeP6(); window.location.href = u; }
+function update() {
+  const pay = document.getElementById("pay");
+  pay.textContent = amount > 0 ? `Pay $${amount}${monthly ? " a month" : ""} and download` : "Download free";
+  document.getElementById("paypal").href = amount > 0 && !monthly ? `${PAYPAL}/${amount}USD` : PAYPAL;
+  document.getElementById("safe").textContent = monthly
+    ? "Ko-fi opens in a new tab: choose \"Make this monthly\" there. Your download starts here."
+    : "Ko-fi opens in a new tab and your download starts here. Omnex never sees your card.";
+}
+document.getElementById("amts").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-a]"); if (!b) return;
+  amount = Number(b.dataset.a); document.getElementById("other").value = "";
+  document.querySelectorAll(".amt").forEach((x) => x.classList.toggle("on", x === b)); update();
+});
+document.getElementById("other").addEventListener("input", (e) => {
+  e.target.value = e.target.value.replace(/[^0-9]/g, "").slice(0, 4);
+  amount = Number(e.target.value || 0);
+  document.querySelectorAll(".amt").forEach((x) => x.classList.remove("on")); update();
+});
+document.querySelectorAll("[data-m]").forEach((b) => b.addEventListener("click", () => {
+  monthly = b.dataset.m === "1"; document.querySelectorAll("[data-m]").forEach((x) => x.classList.toggle("on", x === b)); update();
+}));
+document.getElementById("pay").addEventListener("click", () => { if (amount > 0) window.open(KOFI, "_blank", "noopener"); startDownload(); });
+document.getElementById("free").addEventListener("click", startDownload);
+document.getElementById("close").addEventListener("click", closeP6);
+document.getElementById("p6").addEventListener("click", (e) => { if (e.target.id === "p6") closeP6(); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeP6(); });
+load();
+</script>
+</body>
+</html>
