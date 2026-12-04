@@ -33,10 +33,15 @@ Chat with Claude, ChatGPT, Gemini and local models side by side, steer your codi
 
 <a name="whats-new"></a>
 <details>
-<summary><h2>🆕 What's new in 5.9</h2></summary>
+<summary><h2>🆕 What's new in 5.10</h2></summary>
 
 | | |
 |---|---|
+| ⌨ **Code: agents in your projects** | A new Code page next to Chat. Claude Code and Codex work in your project folders inside Omnex, each session in its own worktree, with Ask, Accept edits, Plan or Auto. *(5.10)* |
+| 🗂 **Environments** | Pick a folder or create one where you choose. Omnex finds the projects Claude Code and Codex already use and keeps them in sync; export any of them to a file or the CLIs. *(5.10)* |
+| 🔍 **Review, pull requests and tests** | Line-by-line review with comments and undo, AI-suggested commits, draft pull requests that fix their own failing checks, Run with a preview pane and Tests. *(5.10)* |
+| ⏭ **Keep going and code from anywhere** | When a plan runs out mid-task, continue on the other AI or account in the same worktree. Run sessions on your always-on PC and approve, review and merge from the phone. *(5.10)* |
+| ☰ **One Menu button, ten looks** | Chat and Code share a side panel with recents and one big Menu button for every page. Pick from ten looks and ten menus in Settings → Appearance. *(5.10)* |
 | 🌐 **Every AI in one place** | Groq, Grok, llama.cpp, Jan, GPT4All and any OpenAI-compatible server join Claude, ChatGPT, Gemini, OpenRouter, Ollama and LM Studio, with live AI status and a ★ Smart pick. *(5.9)* |
 | 🔁 **Accounts that look after themselves** | When an account runs low, Omnex offers the next one, with budgets per account and project, and one history of every chat from every AI. *(5.9)* |
 | 📄 **Office files, code and the browser** | The AI makes Word, Excel, PowerPoint and PDF files, runs code with charts in a sealed sandbox, reads PDFs and Office files, and can drive Omnex's built-in browser. *(5.9)* |
@@ -44,9 +49,6 @@ Chat with Claude, ChatGPT, Gemini and local models side by side, steer your codi
 | 🖼 **Pictures in any chat** | Ask for a picture in any chat: Stable Diffusion on your PC, your OpenAI key, a free online engine, or ChatGPT inside Omnex on your own plan. *(5.9)* |
 | ⌨ **Omnex over any app** | Ctrl+Alt+Space opens a small ask box anywhere. Slack, Google Drive and Word, Excel and PowerPoint connect to Omnex. *(5.9)* |
 | 📱 **An AI on your phone** | A small AI that runs on the phone itself with no PC or internet, chats handed between PC and phone, and files sent to your phone. *(5.9)* |
-| 💜 **Pay what you want** | Omnex stays free for everyone. Support it with any amount from Settings → About, the installer's welcome page or the [download page](https://aidenstickel.github.io/Omnex/), $0 included. *(5.8.5)* |
-| 🗒 **Notes on every device** | A Notes page on Windows, Mac and your phone. Notes, checklists, pins and files sync live through your own server, and **Chat about this note** opens it in a chat. *(5.8.4)* |
-| ✦ **Claude and ChatGPT inside Omnex** | Artifacts and Canvas, memory, a thinking control, earlier answers kept as versions, temporary chats and deep research, on the plans you already have. *(5.8)* |
 
 <sub>Every release is listed in the app under **What's New** and on the [Releases](https://github.com/AidenStickel/Omnex/releases) page.</sub>
 
